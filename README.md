@@ -50,3 +50,13 @@ research-data-analysis-python/
 ├── outputs/
 ├── README.md
 └── requirements.txt
+
+Project Status
+
+🚧 Project currently in development.
+
+Author
+
+Daniel Kuseo Kuyo
+Statistics & Data Analyst
+Master's Student in Data Analytics
